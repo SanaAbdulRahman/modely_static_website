@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "name": "Metropolis Tower",
+    "description": "A stunning architectural model of a futuristic skyscraper.",
+    "price": 2500,
+    "imageUrl": "https://picsum.photos/seed/metropolis/600/400",
+    "category": "Architectural",
+    "fullDescription": "The Metropolis Tower is a 1:500 scale model, meticulously crafted with laser-cut acrylic and detailed 3D printed components. It features internal LED lighting to simulate a living building. Perfect for architectural firms and real estate developers.",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Classic Roadster",
+    "description": "A 1:18 scale model of a vintage 1950s sports car.",
+    "price": 450,
+    "imageUrl": "https://picsum.photos/seed/roadster/600/400",
+    "category": "Vehicle",
+    "fullDescription": "Experience nostalgia with this highly detailed Classic Roadster model. Featuring a die-cast metal body, opening doors, a detailed engine bay, and a luxurious interior, it's a must-have for any classic car enthusiast.",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Orbital Space Station",
+    "description": "A complex and detailed model of a futuristic space station.",
+    "price": 1800,
+    "imageUrl": "https://picsum.photos/seed/station/600/400",
+    "category": "Sci-Fi",
+    "fullDescription": "This 1:1000 scale Orbital Space Station model is assembled from over 500 individual parts. It showcases intricate details including solar panels, docking bays, and habitation modules. A centerpiece for any sci-fi collection.",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Suburban Dream Home",
+    "description": "A beautiful 1:100 scale model of a modern family home.",
+    "price": 1200,
+    "imageUrl": "https://picsum.photos/seed/home/600/400",
+    "category": "Architectural",
+    "fullDescription": "This model represents a modern suburban home with a fully detailed interior, removable roof, and landscaped garden. It is ideal for showcasing residential architecture and interior design concepts.",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "F-22 Raptor Jet",
+    "description": "A sleek 1:72 scale model of the iconic fighter jet.",
+    "price": 300,
+    "imageUrl": "https://picsum.photos/seed/jet/600/400",
+    "category": "Vehicle",
+    "fullDescription": "An accurate representation of the F-22 Raptor, this model features authentic decals, a detailed cockpit, and optional landing gear positions. Made from high-quality plastic and pre-painted for a professional finish.",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "name": "Steampunk Airship",
+    "description": "An imaginative model of a Victorian-era fantasy airship.",
+    "price": 950,
+    "imageUrl": "https://picsum.photos/seed/airship/600/400",
+    "category": "Fantasy",
+    "fullDescription": "Let your imagination soar with this Steampunk Airship model. Adorned with brass-finished details, propellers, and a detailed command deck, this piece captures the essence of the steampunk genre.",
+    "featured": true
+  },
+  {
+    "id": 7,
+    "name": "Container Ship 'Odyssey'",
+    "description": "A massive 1:350 scale model of a modern container vessel.",
+    "price": 3200,
+    "imageUrl": "https://picsum.photos/seed/ship/600/400",
+    "category": "Vehicle",
+    "fullDescription": "The 'Odyssey' container ship model is a testament to modern engineering. It includes hundreds of miniature containers, a detailed bridge, and accurate hull markings. A perfect display for maritime companies.",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "name": "Elven Citadel",
+    "description": "A breathtaking model of a fantasy elven city.",
+    "price": 2800,
+    "imageUrl": "https://picsum.photos/seed/citadel/600/400",
+    "category": "Fantasy",
+    "fullDescription": "Crafted with an eye for ethereal beauty, the Elven Citadel features delicate spires, crystalline structures, and flowing architecture. This is a one-of-a-kind piece for serious fantasy collectors.",
+    "featured": false
+  },
+  {
+    "id": 9,
+    "name": "Downtown Core Diorama",
+    "description": "A detailed diorama of a bustling city center block.",
+    "price": 4500,
+    "imageUrl": "https://picsum.photos/seed/diorama/600/400",
+    "category": "Architectural",
+    "fullDescription": "This city diorama captures a moment in time, complete with miniature vehicles, people, and detailed storefronts. It's a complex piece that tells a story, ideal for museums or large-scale presentations.",
+    "featured": false
+  },
+  {
+    "id": 10,
+    "name": "Heavy-Duty Excavator",
+    "description": "A 1:50 scale model of a powerful construction excavator.",
+    "price": 600,
+    "imageUrl": "https://picsum.photos/seed/excavator/600/400",
+    "category": "Vehicle",
+    "fullDescription": "Built to impress, this die-cast metal excavator model features a fully articulated arm, rotating cab, and realistic hydraulic details. A robust model for construction enthusiasts and industrial displays.",
+    "featured": false
+  },
+  {
+    "id": 11,
+    "name": "The Grand Library",
+    "description": "An intricate interior model of a classic, multi-story library.",
+    "price": 1900,
+    "imageUrl": "https://picsum.photos/seed/library/600/400",
+    "category": "Architectural",
+    "fullDescription": "This cutaway model of The Grand Library reveals thousands of miniature books, grand staircases, and detailed reading nooks. It's a tribute to knowledge and classic architecture.",
+    "featured": false
+  },
+  {
+    "id": 12,
+    "name": "Cyberpunk 'Ronin' Mech",
+    "description": "A posable action model of a futuristic combat mech.",
+    "price": 750,
+    "imageUrl": "https://picsum.photos/seed/mech/600/400",
+    "category": "Sci-Fi",
+    "fullDescription": "The 'Ronin' Mech model is a fully articulated figure with a wide range of motion. It includes interchangeable weapons and a custom display stand, bringing a piece of the cyberpunk future to your collection.",
+    "featured": true
+  }
+]
